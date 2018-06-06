@@ -8,6 +8,8 @@ https://admin.cloud.service.gov.uk/organisations
 Waves development is set up in the space: `development` and comprises of two apps:
 `mca-waves` and `mca-waves-worker`.
 
+The UI can be seen at: `https://mca-waves.cloudapps.digital/`
+
 ## Deployment Overview
 Both apps are deployed with the same manifest file, from the command line (within the application) as:
 ```
