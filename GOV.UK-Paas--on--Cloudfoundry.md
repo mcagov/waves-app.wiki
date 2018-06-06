@@ -29,4 +29,5 @@ To access a rails console:
 cf ssh mca-waves -t -c "/tmp/lifecycle/launcher /home/vcap/app 'rails c' ''"
 ```
 ## Travis
-The user for Travis is `waves.system1@mcga.gov.uk`
+The user for Travis is `waves.system1@mcga.gov.uk`.
+The `travis.yml` file is used to configure deployments.
