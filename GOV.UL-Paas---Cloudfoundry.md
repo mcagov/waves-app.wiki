@@ -24,3 +24,7 @@ Getting services in org mca-waves-system / space development as toby.privett@mcg
 name                   service    plan                   bound apps                    last operation
 pg-waves-development   postgres   tiny-unencrypted-9.5   mca-waves, mca-waves-worker   create succeeded
 ```
+To access a rails console:
+```
+cf ssh mca-waves -t -c "/tmp/lifecycle/launcher /home/vcap/app 'rails c' ''"
+```
