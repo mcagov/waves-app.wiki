@@ -9,10 +9,9 @@ Waves development is set up in the space: `development` and comprises of two app
 `mca-waves` and `mca-waves-worker`.
 
 ## Deployment Overview
-Each app has its own manifest file, and they are deployed from the command line (within the application) as:
+Both apps are deployed with the same manifest file, from the command line (within the application) as:
 ```
-cf push mca-waves -f web_manifest.yml
-cf push mca-waves -f worker_manifest.yml
+cf push
 ```
 Both apps use the same environment variables, to view them:
 ```
