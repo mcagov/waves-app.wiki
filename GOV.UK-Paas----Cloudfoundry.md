@@ -8,6 +8,7 @@ https://admin.cloud.service.gov.uk/organisations
 Waves development is set up in the space: `development` and comprises of two apps:
 `mca-waves` and `mca-waves-worker`.
 
+## Deployment Overview
 Each app has its own manifest file, and they are deployed from the command line (within the application) as:
 ```
 cf push mca-waves -f web_manifest.yml
@@ -28,3 +29,5 @@ To access a rails console:
 ```
 cf ssh mca-waves -t -c "/tmp/lifecycle/launcher /home/vcap/app 'rails c' ''"
 ```
+## Travis
+The user for Travis is `waves.system1@mcga.gov.uk`
