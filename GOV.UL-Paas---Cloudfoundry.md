@@ -1,0 +1,26 @@
+**Documentation**
+https://docs.cloud.service.gov.uk/#technical-documentation-for-gov-uk-paas
+
+**Users / Accounts**
+https://admin.cloud.service.gov.uk/organisations
+
+***
+Waves development is set up in the space: `development` and comprises of two apps:
+`mca-waves` and `mca-waves-worker`.
+
+Each app has its own manifest file, and they are deployed from the command line (within the application) as:
+```
+cf push mca-waves -f web_manifest.yml
+cf push mca-waves -f worker_manifest.yml
+```
+Both apps use the same environment variables, to view them:
+```
+cf env mca-waves
+```
+They are also bound to the same Postgres service:
+``` 
+$ cf services
+Getting services in org mca-waves-system / space development as toby.privett@mcga.gov.uk...
+name                   service    plan                   bound apps                    last operation
+pg-waves-development   postgres   tiny-unencrypted-9.5   mca-waves, mca-waves-worker   create succeeded
+```
