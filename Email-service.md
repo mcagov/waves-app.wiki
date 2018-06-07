@@ -2,10 +2,10 @@ Waves uses a third party email service to deliver a variety of email notificatio
 
 Currently, Waves uses a private SMTP account with [Mailgun](https://www.mailgun.com/).
 
-Expect environment variables to support a SMTP service are:
+Expected environment variables to support a SMTP service are:
 ```
-SMTP_ADDRESS:  
-SMTP_DOMAIN: 
-SMTP_PASSWORD:  
-SMTP_USERNAME:
+SMTP_ADDRESS  
+SMTP_DOMAIN 
+SMTP_PASSWORD  
+SMTP_USERNAME
 ```
