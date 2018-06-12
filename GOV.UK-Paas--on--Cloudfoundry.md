@@ -5,8 +5,8 @@ https://docs.cloud.service.gov.uk/#technical-documentation-for-gov-uk-paas
 https://admin.cloud.service.gov.uk/organisations
 
 ***
-Waves development is set up in the space: `development` and comprises of two apps:
-`mca-waves` and `mca-waves-worker`.
+Waves development is set up in the space: `development` and comprises of three apps:
+`mca-waves`, `mca-waves-worker` and `mca-waves-scheduler`.
 
 The UI can be seen at: `https://mca-waves.cloudapps.digital/`
 
