@@ -33,3 +33,9 @@ cf ssh mca-waves -t -c "/tmp/lifecycle/launcher /home/vcap/app 'rails c' ''"
 ## Travis
 The user for Travis is `waves.system1@mcga.gov.uk`.
 The `travis.yml` file is used to configure deployments.
+
+*** Skipping the manifest ***
+To deploy from the cli without a manifest:
+```
+cf push app-name --no-manifest
+```
