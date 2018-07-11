@@ -28,11 +28,11 @@ pg-waves-development   postgres   tiny-unencrypted-9.5   mca-waves, mca-waves-wo
 ```
 To access a rails console:
 ```
+cf ssh mca-waves -t -c "/tmp/lifecycle/launcher /home/vcap/app 'rails c' ''"
+```
 To deploy from the cli without a manifest:
 ```
 cf push app-name --no-manifest
-```
-cf ssh mca-waves -t -c "/tmp/lifecycle/launcher /home/vcap/app 'rails c' ''"
 ```
 ## Travis
 The user for Travis is `waves.system1@mcga.gov.uk`.
