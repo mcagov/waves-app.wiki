@@ -34,6 +34,11 @@ To deploy from the cli without a manifest:
 ```
 cf push app-name --no-manifest
 ```
+To run a rake task, eg to reset the database:
+```
+cf run-task mca-waves "bin/rails db:reset DISABLE_DATABASE_ENVIRONMENT_CHECK=1" --name reset-db
+```
+
 ## Travis
 The user for Travis is `waves.system1@mcga.gov.uk`.
 The `travis.yml` file is used to configure deployments.
