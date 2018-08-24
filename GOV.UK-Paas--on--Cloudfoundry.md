@@ -34,9 +34,9 @@ To deploy from the cli without a manifest:
 ```
 cf push app-name --no-manifest
 ```
-To run a rake task, eg to migrate the database:
+To run a rake task, eg to seed some data:
 ```
-cf run-task mca-waves "bin/rails db:migrate" --name reset-db
+cf run-task mca-waves "bin/rails seed" 
 ```
 
 ## Travis
