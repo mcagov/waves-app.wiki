@@ -36,7 +36,7 @@ cf push app-name --no-manifest
 ```
 To run a rake task, eg to seed some data:
 ```
-cf run-task mca-waves "bin/rails seed" 
+cf run-task mca-waves "bin/rails seed" --name seed-data
 ```
 
 ## Travis
